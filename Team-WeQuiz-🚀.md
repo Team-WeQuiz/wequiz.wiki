@@ -1,4 +1,3 @@
-# Team WeQuiz
 :wave: 안녕하세요!  
 "AI가 생성한 퀴즈를 친구들과 함께 푸는 서비스"를 만들고 있는 Team WeQuiz 입니다.
 
