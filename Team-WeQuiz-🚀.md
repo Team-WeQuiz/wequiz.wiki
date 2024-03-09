@@ -66,6 +66,3 @@ NextJS
 <aside>
 NextJS
 </aside>
-
----
-Copyright 2024. `WeQuiz` All rights reserved.
